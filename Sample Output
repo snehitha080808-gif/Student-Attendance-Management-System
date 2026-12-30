@@ -1,0 +1,16 @@
+1. Add Employee
+2. View Employees
+3. Search Employee
+4. Exit
+
+Enter choice: 1
+Enter ID: 101
+Enter Name: Sai
+Enter Salary: 30000
+
+Employee Added Successfully!
+
+Enter choice: 2
+ID: 101
+Name: Sai
+Salary: 30000.0
